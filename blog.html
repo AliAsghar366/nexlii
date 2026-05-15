@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Blog — VoIP Insights, Guides & News | Nexli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="nav" id="nav">
+  <div class="w">
+    <a href="index.html" class="nav-logo">Nex<span>li</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sip-trunking.html">SIP Trunking</a></li>
+      <li><a href="did-numbers.html">DID Numbers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html" class="on">Blog</a></li>
+    </ul>
+    <div class="nav-btns">
+      <button class="btn bo" onclick="openModal()">Login</button>
+      <button class="btn bp" onclick="openModal()">Get Started</button>
+    </div>
+    <div class="ham" id="ham"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mob" id="mob">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sip-trunking.html">SIP Trunking</a></li>
+      <li><a href="did-numbers.html">DID Numbers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <div class="mob-btns">
+      <button class="btn bo" onclick="openModal()">Login</button>
+      <button class="btn bp" onclick="openModal()">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero short" style="background-image:url('https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w hero-in">
+    <div class="hc">
+      <div class="htag">Blog &amp; Resources</div>
+      <h1>VoIP Insights,<br><span class="gt">Guides &amp; News</span></h1>
+      <p class="hero-p">Stay up to date with the latest in SIP trunking, VoIP technology, industry trends, and Nexli product updates.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CATEGORY FILTER ══ -->
+<section style="background:#fff;padding:28px 0;border-bottom:1px solid rgba(0,87,255,.06)">
+  <div class="w">
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+      <span style="color:var(--gray);font-size:14px;font-weight:500;margin-right:4px">Filter:</span>
+      <button onclick="filterBlog(this,'all')" style="padding:7px 18px;border-radius:40px;border:1px solid var(--blue);background:var(--blue);color:#fff;font-size:13px;font-weight:600;cursor:pointer;transition:all .3s" class="filter-btn active">All Posts</button>
+      <button onclick="filterBlog(this,'guide')" style="padding:7px 18px;border-radius:40px;border:1px solid rgba(0,87,255,.2);background:transparent;color:var(--blue);font-size:13px;font-weight:600;cursor:pointer;transition:all .3s" class="filter-btn">Guides</button>
+      <button onclick="filterBlog(this,'news')" style="padding:7px 18px;border-radius:40px;border:1px solid rgba(0,87,255,.2);background:transparent;color:var(--blue);font-size:13px;font-weight:600;cursor:pointer;transition:all .3s" class="filter-btn">News</button>
+      <button onclick="filterBlog(this,'product')" style="padding:7px 18px;border-radius:40px;border:1px solid rgba(0,87,255,.2);background:transparent;color:var(--blue);font-size:13px;font-weight:600;cursor:pointer;transition:all .3s" class="filter-btn">Product</button>
+      <button onclick="filterBlog(this,'tips')" style="padding:7px 18px;border-radius:40px;border:1px solid rgba(0,87,255,.2);background:transparent;color:var(--blue);font-size:13px;font-weight:600;cursor:pointer;transition:all .3s" class="filter-btn">Tips</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURED POST ══ -->
+<section class="s" style="background:#fff;padding-bottom:0">
+  <div class="w">
+    <div class="sh" style="margin-bottom:32px">
+      <span class="tag">Featured Article</span>
+      <h2>Editor's <span class="gt">Pick</span></h2>
+    </div>
+    <div class="bfeat">
+      <div class="bc lg fi">
+        <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&dpr=1" alt="SIP Trunking Guide 2025" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">Guide</span>
+          <h3>The Complete Guide to SIP Trunking in 2025: Everything Your Business Needs to Know</h3>
+          <p>A comprehensive deep-dive into modern SIP trunking — from the technical basics to choosing the right provider, migrating from ISDN, managing costs, and future-proofing your voice infrastructure. Essential reading for IT managers and CTOs.</p>
+          <div class="bmeta">
+            <span>May 10, 2025 · 15 min read</span>
+            <a href="#">Read Full Article →</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div class="bc fi d1">
+          <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="Cost reduction tips" class="pi lo" loading="lazy">
+          <div class="bcb">
+            <span class="btag">Tips</span>
+            <h3>7 Ways to Cut Your Business Phone Bill by 70%</h3>
+            <p>Practical, actionable strategies that businesses are using right now to slash their telecoms costs.</p>
+            <div class="bmeta"><span>May 5, 2025 · 8 min read</span><a href="#">Read →</a></div>
+          </div>
+        </div>
+        <div class="bc fi d2">
+          <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="Infrastructure guide" class="pi lo" loading="lazy">
+          <div class="bcb">
+            <span class="btag">Guide</span>
+            <h3>Building Resilient VoIP Infrastructure for Enterprise</h3>
+            <p>Redundancy architectures, failover strategies, and best practices for mission-critical voice.</p>
+            <div class="bmeta"><span>Apr 28, 2025 · 10 min read</span><a href="#">Read →</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ALL POSTS ══ -->
+<section class="s" style="background:#fff">
+  <div class="w">
+    <div class="sh" style="margin-bottom:32px">
+      <span class="tag">Latest Articles</span>
+      <h2>All <span class="gt">Posts</span></h2>
+    </div>
+    <div class="blg" id="blog-grid">
+      <div class="bc fi" data-cat="guide">
+        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="DID numbers guide" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">Guide</span>
+          <h3>DID Numbers Explained: A Plain-English Guide for Business Owners</h3>
+          <p>What DID numbers are, why you need them, and how to get local numbers in any country for your business.</p>
+          <div class="bmeta"><span>Apr 20, 2025 · 7 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+      <div class="bc fi d1" data-cat="news">
+        <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="Product update" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">News</span>
+          <h3>Nexli Expands to 20 New Countries Including Brazil, Mexico &amp; Indonesia</h3>
+          <p>We're thrilled to announce DID number availability and SIP trunking connectivity in 20 new markets across Latin America and Southeast Asia.</p>
+          <div class="bmeta"><span>Apr 14, 2025 · 3 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+      <div class="bc fi d2" data-cat="product">
+        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="New analytics feature" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">Product</span>
+          <h3>Introducing Real-Time Call Quality Scoring — Now in Your Nexli Dashboard</h3>
+          <p>Our new MOS (Mean Opinion Score) analytics give you instant visibility into call quality across every channel and trunk in real time.</p>
+          <div class="bmeta"><span>Apr 7, 2025 · 5 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+      <div class="bc fi d3" data-cat="tips">
+        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="Remote work VoIP" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">Tips</span>
+          <h3>The Remote Team's Guide to Setting Up a Professional Phone System</h3>
+          <p>Step-by-step guide for distributed teams looking to set up a professional, cost-effective phone system without an on-premise PBX.</p>
+          <div class="bmeta"><span>Mar 28, 2025 · 9 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+      <div class="bc fi d4" data-cat="guide">
+        <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="Asterisk integration" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">Guide</span>
+          <h3>How to Connect Nexli SIP Trunking to Asterisk (Step-by-Step)</h3>
+          <p>A complete walkthrough for configuring Asterisk with Nexli SIP trunking — including pjsip.conf, extensions.conf, and troubleshooting tips.</p>
+          <div class="bmeta"><span>Mar 19, 2025 · 12 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+      <div class="bc fi d5" data-cat="news">
+        <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="Industry news" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">News</span>
+          <h3>The End of ISDN: What Businesses Need to Do Before the 2025 Switch-Off</h3>
+          <p>ISDN lines are being switched off across Europe and the US. Here's what businesses need to know — and what to do before the deadline.</p>
+          <div class="bmeta"><span>Mar 10, 2025 · 6 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+      <div class="bc fi" data-cat="tips">
+        <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="Contact center tips" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">Tips</span>
+          <h3>10 Contact Center Metrics Every Manager Should Track in 2025</h3>
+          <p>From AHT and FCR to MOS scores and channel utilization — the metrics that actually predict customer satisfaction and operational efficiency.</p>
+          <div class="bmeta"><span>Feb 28, 2025 · 8 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+      <div class="bc fi d1" data-cat="product">
+        <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="API update" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">Product</span>
+          <h3>Nexli REST API v3: Faster, More Powerful, Fully Documented</h3>
+          <p>Our API v3 release brings 3x faster provisioning, new webhook events, bulk number management, and enhanced CDR filtering capabilities.</p>
+          <div class="bmeta"><span>Feb 14, 2025 · 4 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+      <div class="bc fi d2" data-cat="guide">
+        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600&h=300&dpr=1" alt="VoIP security" class="pi lo" loading="lazy">
+        <div class="bcb">
+          <span class="btag">Guide</span>
+          <h3>VoIP Security Best Practices: Protecting Your Business Phone System</h3>
+          <p>Fraud prevention, TLS/SRTP encryption, IP whitelisting, and the security checklist every business should follow before going live.</p>
+          <div class="bmeta"><span>Jan 30, 2025 · 11 min read</span><a href="#">Read →</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Load More -->
+    <div style="text-align:center;margin-top:40px">
+      <button class="btn bod btn-lg" onclick="loadMore(this)">Load More Articles</button>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="nl-box">
+      <h3>Never Miss an Update</h3>
+      <p>Get the latest VoIP guides, product news, and industry insights delivered to your inbox every week.</p>
+      <form class="nl-f" onsubmit="subscribeNewsletter(event)">
+        <input type="email" placeholder="your@email.com" required>
+        <button type="submit" class="btn">Subscribe →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-s" style="background-image:url('https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w">
+    <div class="fi">
+      <h2>Ready to <span class="gt">Get Started?</span></h2>
+      <p>Stop reading about great VoIP — experience it. Set up your Nexli account in under 5 minutes.</p>
+      <button class="btn bp btn-lg" onclick="openModal()">Start Free Trial →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="foot">
+  <div class="foot-main">
+    <div class="w">
+      <div class="foot-g">
+        <div>
+          <a href="index.html" class="flogo">Nex<span>li</span></a>
+          <p class="fdesc">Enterprise-grade VoIP and SIP trunking solutions for businesses worldwide. Connect smarter. Scale faster.</p>
+          <div class="fsoc">
+            <a href="#" class="fsc">𝕏</a><a href="#" class="fsc">in</a>
+            <a href="#" class="fsc">f</a><a href="#" class="fsc">▶</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="fch">Products</h4>
+          <ul class="fll">
+            <li><a href="sip-trunking.html">SIP Trunking</a></li>
+            <li><a href="did-numbers.html">DID Numbers</a></li>
+            <li><a href="#">Cloud PBX</a></li>
+            <li><a href="#">SMS Gateway</a></li>
+            <li><a href="#">Video Conferencing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="fch">Company</h4>
+          <ul class="fll">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="fch">Support</h4>
+          <ul class="fll">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Status Page</a></li>
+            <li><a href="#">Network Map</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="f-form">
+        <h3>Send Us a Message</h3>
+        <form onsubmit="submitFooter(event)">
+          <div class="ffg">
+            <div class="fg"><label>Name</label><input type="text" placeholder="John Smith" required></div>
+            <div class="fg"><label>Email</label><input type="email" placeholder="john@company.com" required></div>
+            <div class="fg fw"><label>Message</label><textarea placeholder="How can we help?" required></textarea></div>
+          </div>
+          <div class="f-suc" id="f-suc">✓ Message received! We'll respond within 24 hours.</div>
+          <button type="submit" class="btn bp" style="margin-top:14px">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="w">
+    <div class="foot-bot">
+      <p>© 2025 Nexli Technologies Inc. All rights reserved.</p>
+      <div class="fbl">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ MODAL ══ -->
+<div class="ov" id="ov">
+  <div class="md">
+    <button class="md-x" onclick="closeModal()">✕</button>
+    <div id="mf">
+      <h2 id="md-title">Start Your Free Trial</h2>
+      <p class="md-sub" id="md-sub">Create your account and start making calls in under 5 minutes.</p>
+      <form onsubmit="submitModal(event)">
+        <div class="mfg"><label>Full Name</label><input type="text" id="md-name" placeholder="John Smith" required></div>
+        <div class="mfg"><label>Work Email</label><input type="email" placeholder="john@company.com" required></div>
+        <div class="mfg" id="comp-wrap"><label>Company</label><input type="text" placeholder="Acme Corp"></div>
+        <div class="mfg" id="plan-wrap" style="display:none"><label>Selected Plan</label><input type="text" id="md-plan" readonly style="opacity:.65;cursor:not-allowed"></div>
+        <button type="submit" class="btn bp btn-lg">Get Started Free →</button>
+      </form>
+    </div>
+    <div class="md-ok" id="md-ok">
+      <div class="md-ok-ico">🎉</div>
+      <h3>You're In!</h3>
+      <p>Check your email for the confirmation link and next steps to get started.</p>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+<script>
+// Blog filter
+function filterBlog(btn, cat) {
+  document.querySelectorAll('.filter-btn').forEach(b => {
+    b.style.background = 'transparent';
+    b.style.color = 'var(--blue)';
+    b.style.borderColor = 'rgba(0,87,255,.2)';
+  });
+  btn.style.background = 'var(--blue)';
+  btn.style.color = '#fff';
+  btn.style.borderColor = 'var(--blue)';
+  document.querySelectorAll('#blog-grid .bc').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+function loadMore(btn) {
+  btn.textContent = 'No more articles to load';
+  btn.disabled = true;
+  btn.style.opacity = '.5';
+}
+function subscribeNewsletter(e) {
+  e.preventDefault();
+  const form = e.target;
+  form.innerHTML = '<p style="color:#fff;font-weight:600;font-size:15px;padding:10px 0">✓ You\'re subscribed! Welcome to the Nexli community.</p>';
+}
+</script>
+</body>
+</html>

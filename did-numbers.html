@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>DID Numbers — Virtual Phone Numbers Worldwide | Nexli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="nav" id="nav">
+  <div class="w">
+    <a href="index.html" class="nav-logo">Nex<span>li</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sip-trunking.html">SIP Trunking</a></li>
+      <li><a href="did-numbers.html" class="on">DID Numbers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <div class="nav-btns">
+      <button class="btn bo" onclick="openModal()">Login</button>
+      <button class="btn bp" onclick="openModal()">Get Started</button>
+    </div>
+    <div class="ham" id="ham"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mob" id="mob">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sip-trunking.html">SIP Trunking</a></li>
+      <li><a href="did-numbers.html">DID Numbers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <div class="mob-btns">
+      <button class="btn bo" onclick="openModal()">Login</button>
+      <button class="btn bp" onclick="openModal()">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero short" style="background-image:url('https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w hero-in">
+    <div class="hc">
+      <div class="htag">Virtual Phone Numbers</div>
+      <h1>Local Numbers in<br><span class="gt">100+ Countries</span></h1>
+      <p class="hero-p">Get instant local, toll-free, and international DID numbers. Build local presence in every market — starting from just $1 per month per number.</p>
+      <div class="hbtns">
+        <button class="btn bp btn-lg" onclick="openModal()">Get DID Numbers →</button>
+        <a href="pricing.html" class="btn bo btn-lg">See All Pricing</a>
+      </div>
+      <div class="htrust">
+        <span class="ht"><span class="htck">✓</span>Instant activation</span>
+        <span class="ht"><span class="htck">✓</span>Number porting</span>
+        <span class="ht"><span class="htck">✓</span>100+ countries</span>
+        <span class="ht"><span class="htck">✓</span>From $1/month</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ NUMBER TYPES ══ -->
+<section class="s" style="background:#fff">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">Number Types</span>
+      <h2>Choose the Right Number<br><span class="gt">for Your Business</span></h2>
+      <p>From local numbers that build trust to toll-free numbers that invite calls — we have every number type your business needs.</p>
+    </div>
+    <div class="nt-g">
+      <div class="nt fi">
+        <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Local DID numbers" class="pi lo" loading="lazy">
+        <div class="nt-b">
+          <h3>Local Numbers</h3>
+          <div class="nt-price">From $1<span style="font-size:16px;font-weight:400">/mo</span></div>
+          <div class="nt-from">Available in 100+ countries</div>
+          <p style="margin-top:12px">Build local presence in any market. Customers see a familiar local number and are more likely to call. Ideal for sales teams, support centers, and multi-location businesses.</p>
+          <button class="btn bp" style="margin-top:18px;width:100%;justify-content:center" onclick="openModal('Get Local Numbers','Choose your country and get a local DID number instantly.','Local Number — From $1/mo')">Get Local Numbers →</button>
+        </div>
+      </div>
+      <div class="nt fi d2">
+        <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Toll-free numbers" class="pi lo" loading="lazy">
+        <div class="nt-b">
+          <h3>Toll-Free Numbers</h3>
+          <div class="nt-price">From $4<span style="font-size:16px;font-weight:400">/mo</span></div>
+          <div class="nt-from">US, UK, AU &amp; 40+ countries</div>
+          <p style="margin-top:12px">Toll-free numbers signal a professional, established business. Perfect for customer support, sales hotlines, and any business that wants customers to call without hesitation.</p>
+          <button class="btn bp" style="margin-top:18px;width:100%;justify-content:center" onclick="openModal('Get Toll-Free Numbers','Choose your country and get a toll-free DID number instantly.','Toll-Free — From $4/mo')">Get Toll-Free →</button>
+        </div>
+      </div>
+      <div class="nt fi d4">
+        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="International numbers" class="pi lo" loading="lazy">
+        <div class="nt-b">
+          <h3>International Numbers</h3>
+          <div class="nt-price">From $2<span style="font-size:16px;font-weight:400">/mo</span></div>
+          <div class="nt-from">Global coverage across 100+ countries</div>
+          <p style="margin-top:12px">Receive calls from anywhere in the world. International numbers are perfect for companies with global operations, remote teams, and international customers.</p>
+          <button class="btn bp" style="margin-top:18px;width:100%;justify-content:center" onclick="openModal('Get International Numbers','Choose your country and get an international DID number.','International — From $2/mo')">Get International →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COVERAGE ══ -->
+<section class="s" style="background:var(--light)">
+  <div class="w">
+    <div class="fsplit">
+      <div class="fsi fl">
+        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=1" alt="Global coverage dashboard" class="pi lo" loading="lazy">
+      </div>
+      <div class="fst fr">
+        <span class="tag">Global Coverage</span>
+        <h2>Numbers in <span class="gt">100+ Countries</span> &amp; Growing</h2>
+        <p>Nexli's DID number coverage spans every major market worldwide. From the US and UK to Brazil, Japan, Australia, and beyond — get the numbers you need, wherever your business operates.</p>
+        <ul class="fstl">
+          <li>United States — all area codes available</li>
+          <li>United Kingdom — local &amp; national numbers</li>
+          <li>Australia, Canada, Germany, France &amp; more</li>
+          <li>Emerging markets in Asia, Latin America &amp; Africa</li>
+          <li>New countries added every quarter</li>
+        </ul>
+        <button class="btn bp" onclick="openModal()">Check Your Country →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES ══ -->
+<section class="s" style="background:#fff">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">Features</span>
+      <h2>More Than Just <span class="gt">a Phone Number</span></h2>
+      <p>Every Nexli DID number comes packed with features that make your communications more powerful and flexible.</p>
+    </div>
+    <div class="cg">
+      <div class="gc fi">
+        <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Number porting" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Number Porting</h3><p>Keep your existing numbers. Port from any carrier in 3–10 business days with no service interruption. Our porting team handles everything.</p></div>
+      </div>
+      <div class="gc fi d1">
+        <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Smart routing" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Smart Routing</h3><p>Route inbound calls based on time of day, caller location, agent availability, or any custom logic. IVR, ring groups, and voicemail included.</p></div>
+      </div>
+      <div class="gc fi d2">
+        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Call recording" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Call Recording</h3><p>Record inbound and outbound calls automatically. Store recordings securely in the cloud, download on demand, or stream via webhook to your systems.</p></div>
+      </div>
+      <div class="gc fi d3">
+        <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="SMS capable" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>SMS Capable</h3><p>Many Nexli DID numbers support two-way SMS out of the box. Send and receive text messages on the same number you use for voice calls.</p></div>
+      </div>
+      <div class="gc fi d4">
+        <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Fax to email" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Fax-to-Email</h3><p>Receive faxes on your DID number and have them delivered instantly to your email inbox as PDF attachments. No fax machine required.</p></div>
+      </div>
+      <div class="gc fi d5">
+        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Analytics" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Inbound Analytics</h3><p>Track inbound call volume, peak hours, missed calls, and customer wait times per DID number. Export data or connect to your BI platform.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW TO GET STARTED ══ -->
+<section class="s ibg" style="background-image:url('https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w">
+    <div class="sh">
+      <span class="tag lt">Get Started</span>
+      <h2 class="wh">Your Number Live in <span class="gt">Under 2 Minutes</span></h2>
+      <p class="wh">From signup to receiving your first call — it's the fastest number provisioning in the industry.</p>
+    </div>
+    <div class="pg">
+      <div class="pst dk fi">
+        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&dpr=1" alt="Choose country" class="pst-img pi lo" loading="lazy">
+        <div class="pnum">Step 01</div>
+        <h3>Choose Country &amp; Type</h3>
+        <p>Browse our number inventory, filter by country, area code, or number type. See exact pricing before you commit.</p>
+      </div>
+      <div class="pst dk fi d2">
+        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&dpr=1" alt="Configure routing" class="pst-img pi lo" loading="lazy">
+        <div class="pnum">Step 02</div>
+        <h3>Configure Call Routing</h3>
+        <p>Point the number at your SIP endpoint, trunk, or use our built-in IVR and ring group tools to route calls exactly how you want.</p>
+      </div>
+      <div class="pst dk fi d4">
+        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&dpr=1" alt="Receive calls" class="pst-img pi lo" loading="lazy">
+        <div class="pnum">Step 03</div>
+        <h3>Start Receiving Calls</h3>
+        <p>Your number is live instantly. Share it with customers, add it to your website, or use it for your marketing campaigns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ══ -->
+<section class="sbar" id="stats">
+  <div class="w">
+    <div class="sbg">
+      <div class="si fi"><span class="sn" data-count="100" data-suf="+">0</span><span class="sl">Countries Available</span></div>
+      <div class="si fi d1"><span class="sn" data-count="1000000" data-suf="+">0</span><span class="sl">Numbers in Inventory</span></div>
+      <div class="si fi d2"><span class="sn" data-pre="$" data-count="1" data-suf="/mo">0</span><span class="sl">Starting Price</span></div>
+      <div class="si fi d3"><span class="sn" data-count="2" data-suf=" min">0</span><span class="sl">Average Activation Time</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-s" style="background-image:url('https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w">
+    <div class="fi">
+      <h2>Get Your <span class="gt">DID Number</span> Today</h2>
+      <p>Instant activation. No contracts. Numbers available in 100+ countries starting from $1/month.</p>
+      <button class="btn bp btn-lg" onclick="openModal()">Browse Numbers Free →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="foot">
+  <div class="foot-main">
+    <div class="w">
+      <div class="foot-g">
+        <div>
+          <a href="index.html" class="flogo">Nex<span>li</span></a>
+          <p class="fdesc">Enterprise-grade VoIP and SIP trunking solutions for businesses worldwide. Connect smarter. Scale faster.</p>
+          <div class="fsoc">
+            <a href="#" class="fsc">𝕏</a><a href="#" class="fsc">in</a>
+            <a href="#" class="fsc">f</a><a href="#" class="fsc">▶</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="fch">Products</h4>
+          <ul class="fll">
+            <li><a href="sip-trunking.html">SIP Trunking</a></li>
+            <li><a href="did-numbers.html">DID Numbers</a></li>
+            <li><a href="#">Cloud PBX</a></li>
+            <li><a href="#">SMS Gateway</a></li>
+            <li><a href="#">Video Conferencing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="fch">Company</h4>
+          <ul class="fll">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="fch">Support</h4>
+          <ul class="fll">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Status Page</a></li>
+            <li><a href="#">Network Map</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="f-form">
+        <h3>Send Us a Message</h3>
+        <form onsubmit="submitFooter(event)">
+          <div class="ffg">
+            <div class="fg"><label>Name</label><input type="text" placeholder="John Smith" required></div>
+            <div class="fg"><label>Email</label><input type="email" placeholder="john@company.com" required></div>
+            <div class="fg fw"><label>Message</label><textarea placeholder="How can we help?" required></textarea></div>
+          </div>
+          <div class="f-suc" id="f-suc">✓ Message received! We'll respond within 24 hours.</div>
+          <button type="submit" class="btn bp" style="margin-top:14px">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="w">
+    <div class="foot-bot">
+      <p>© 2025 Nexli Technologies Inc. All rights reserved.</p>
+      <div class="fbl">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ MODAL ══ -->
+<div class="ov" id="ov">
+  <div class="md">
+    <button class="md-x" onclick="closeModal()">✕</button>
+    <div id="mf">
+      <h2 id="md-title">Get DID Numbers</h2>
+      <p class="md-sub" id="md-sub">Get virtual phone numbers in 100+ countries starting from $1/month.</p>
+      <form onsubmit="submitModal(event)">
+        <div class="mfg"><label>Full Name</label><input type="text" id="md-name" placeholder="John Smith" required></div>
+        <div class="mfg"><label>Work Email</label><input type="email" placeholder="john@company.com" required></div>
+        <div class="mfg" id="comp-wrap"><label>Company</label><input type="text" placeholder="Acme Corp"></div>
+        <div class="mfg" id="plan-wrap" style="display:none"><label>Selected Plan</label><input type="text" id="md-plan" readonly style="opacity:.65;cursor:not-allowed"></div>
+        <button type="submit" class="btn bp btn-lg">Get Started Free →</button>
+      </form>
+    </div>
+    <div class="md-ok" id="md-ok">
+      <div class="md-ok-ico">🎉</div>
+      <h3>You're In!</h3>
+      <p>Check your email for the confirmation link and next steps to get started.</p>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

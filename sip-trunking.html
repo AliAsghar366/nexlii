@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SIP Trunking — Enterprise Voice Solutions | Nexli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="nav" id="nav">
+  <div class="w">
+    <a href="index.html" class="nav-logo">Nex<span>li</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sip-trunking.html" class="on">SIP Trunking</a></li>
+      <li><a href="did-numbers.html">DID Numbers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <div class="nav-btns">
+      <button class="btn bo" onclick="openModal()">Login</button>
+      <button class="btn bp" onclick="openModal()">Get Started</button>
+    </div>
+    <div class="ham" id="ham"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mob" id="mob">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sip-trunking.html">SIP Trunking</a></li>
+      <li><a href="did-numbers.html">DID Numbers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <div class="mob-btns">
+      <button class="btn bo" onclick="openModal()">Login</button>
+      <button class="btn bp" onclick="openModal()">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero short" style="background-image:url('https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w hero-in">
+    <div class="hc">
+      <div class="htag">Enterprise SIP Trunking</div>
+      <h1>Connect Your Business<br>with <span class="gt">HD SIP Trunking</span></h1>
+      <p class="hero-p">Replace legacy PSTN lines with modern, scalable SIP trunking. Cut costs by up to 60%, improve call quality, and gain full control over your voice infrastructure.</p>
+      <div class="hbtns">
+        <button class="btn bp btn-lg" onclick="openModal()">Get SIP Trunking →</button>
+        <a href="pricing.html" class="btn bo btn-lg">See Pricing</a>
+      </div>
+      <div class="htrust">
+        <span class="ht"><span class="htck">✓</span>No setup fees</span>
+        <span class="ht"><span class="htck">✓</span>Instant activation</span>
+        <span class="ht"><span class="htck">✓</span>99.99% Uptime SLA</span>
+        <span class="ht"><span class="htck">✓</span>Cancel anytime</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHAT IS SIP ══ -->
+<section class="s" style="background:#fff">
+  <div class="w">
+    <div class="fsplit">
+      <div class="fst fl">
+        <span class="tag">What Is SIP Trunking?</span>
+        <h2>Replace Old Phone Lines with <span class="gt">Modern VoIP</span></h2>
+        <p>SIP (Session Initiation Protocol) trunking connects your existing PBX or UCaaS platform to the public telephone network over the internet — replacing expensive legacy ISDN and PSTN lines.</p>
+        <p>With Nexli SIP trunking, you get enterprise-grade voice infrastructure at a fraction of the cost. Scale up or down instantly, add channels in seconds, and manage everything from a single dashboard.</p>
+        <ul class="fstl">
+          <li>Works with any SIP-compatible PBX or UC platform</li>
+          <li>Reduce PSTN costs by up to 60%</li>
+          <li>Add unlimited concurrent channels on demand</li>
+          <li>Full redundancy with automatic failover</li>
+        </ul>
+        <button class="btn bp" onclick="openModal()">Start Free Trial →</button>
+      </div>
+      <div class="fsi fr">
+        <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=1" alt="Business team using VoIP" class="pi lo" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BENEFITS GRID ══ -->
+<section class="s" style="background:var(--light)">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">Why Nexli SIP Trunking</span>
+      <h2>The Features That <span class="gt">Set Us Apart</span></h2>
+      <p>Built for enterprises that can't afford downtime and won't compromise on quality.</p>
+    </div>
+    <div class="cg">
+      <div class="gc fi">
+        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="HD voice quality" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>HD Voice Quality</h3><p>Wideband codecs (G.722, Opus) deliver crystal-clear audio. Adaptive jitter buffer and packet loss concealment maintain quality even on imperfect networks.</p></div>
+      </div>
+      <div class="gc fi d1">
+        <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Automatic failover" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Automatic Failover</h3><p>Sub-second failover detection with automatic rerouting ensures zero dropped calls. Primary and secondary trunks with intelligent load balancing.</p></div>
+      </div>
+      <div class="gc fi d2">
+        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Elastic channels" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Elastic Channels</h3><p>Start with 1 channel and scale to thousands instantly. No pre-provisioning, no commitments — pay only for what you use each month.</p></div>
+      </div>
+      <div class="gc fi d3">
+        <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Security" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>End-to-End Security</h3><p>TLS signaling and SRTP media encryption protect every call. IP whitelisting, two-factor authentication, and real-time fraud detection included.</p></div>
+      </div>
+      <div class="gc fi d4">
+        <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="REST API" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Full API Control</h3><p>Provision trunks, manage channels, pull CDRs, and configure routing — all via our RESTful API with comprehensive documentation and SDKs.</p></div>
+      </div>
+      <div class="gc fi d5">
+        <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Analytics" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b"><h3>Real-Time Analytics</h3><p>Live call monitoring, MOS scoring, DTMF analysis, and custom CDR exports. Build dashboards or push data to your BI tools via webhooks.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ USE CASES ══ -->
+<section class="s" style="background:#fff">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">Use Cases</span>
+      <h2>Perfect for <span class="gt">Every Industry</span></h2>
+      <p>From contact centers to remote teams — Nexli SIP trunking adapts to how your business communicates.</p>
+    </div>
+    <div class="cg">
+      <div class="gc fi">
+        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Contact center" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b">
+          <h3>Contact Centers</h3>
+          <p>Handle thousands of concurrent calls with intelligent routing, IVR, call recording, and real-time agent dashboards. Scale up instantly during peak periods.</p>
+        </div>
+      </div>
+      <div class="gc fi d2">
+        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Remote teams" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b">
+          <h3>Remote & Hybrid Teams</h3>
+          <p>Connect distributed teams worldwide with a single SIP trunk. Soft phones, desk phones, and mobile apps — all on the same number and extension system.</p>
+        </div>
+      </div>
+      <div class="gc fi d4">
+        <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=600&h=360&dpr=1" alt="Enterprise office" class="gc-img pi lo" loading="lazy">
+        <div class="gc-b">
+          <h3>Enterprise Offices</h3>
+          <p>Replace legacy PRI/ISDN lines across all your offices with a single managed SIP trunking solution. Centralized billing, unified management, significant cost savings.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW IT WORKS ══ -->
+<section class="s" style="background:var(--light)">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">Setup Process</span>
+      <h2>Live in <span class="gt">Three Simple Steps</span></h2>
+      <p>No engineers, no hardware, no waiting. Connect to Nexli SIP trunking in minutes.</p>
+    </div>
+    <div class="pg">
+      <div class="pst fi">
+        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&dpr=1" alt="Sign up" class="pst-img pi lo" loading="lazy">
+        <div class="pnum">Step 01</div>
+        <h3>Create Account & Add Credits</h3>
+        <p>Sign up free, add calling credits, and choose your channel count. Our team can help you spec the right setup for your traffic volume.</p>
+      </div>
+      <div class="pst fi d2">
+        <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&dpr=1" alt="Configure PBX" class="pst-img pi lo" loading="lazy">
+        <div class="pnum">Step 02</div>
+        <h3>Configure Your PBX</h3>
+        <p>Enter your SIP credentials into your existing PBX (3CX, FreePBX, Asterisk, Cisco, Avaya and more). We provide step-by-step guides for all major platforms.</p>
+      </div>
+      <div class="pst fi d4">
+        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&dpr=1" alt="Go live" class="pst-img pi lo" loading="lazy">
+        <div class="pnum">Step 03</div>
+        <h3>Go Live & Monitor</h3>
+        <p>Register your trunk and make your first call. Monitor quality metrics, CDRs, and channel usage in real time from your Nexli dashboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ══ -->
+<section class="sbar" id="stats">
+  <div class="w">
+    <div class="sbg">
+      <div class="si fi"><span class="sn" data-count="100" data-suf="+">0</span><span class="sl">Country Coverage</span></div>
+      <div class="si fi d1"><span class="sn" data-count="99.99" data-dec="2" data-suf="%">0</span><span class="sl">Uptime SLA</span></div>
+      <div class="si fi d2"><span class="sn" data-count="60" data-suf="% less">0</span><span class="sl">Vs. Traditional PSTN</span></div>
+      <div class="si fi d3"><span class="sn" data-count="5" data-suf=" min">0</span><span class="sl">Average Setup Time</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIAL ══ -->
+<section class="s" style="background:var(--light)">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">What Customers Say</span>
+      <h2>Real Results from <span class="gt">Real Businesses</span></h2>
+    </div>
+    <div class="tg">
+      <div class="tc fi">
+        <div class="stars">★★★★★</div>
+        <p class="tq">"We migrated 500 agents from ISDN to Nexli SIP in a single weekend. Zero downtime, immediate cost savings of 55%, and call quality actually improved. The support team was with us every step."</p>
+        <div class="ta">
+          <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&dpr=1" alt="James Walker" class="tav pi lo" loading="lazy">
+          <div><div class="tname">James Walker</div><div class="trole">Head of Telecoms, NovaCorp</div></div>
+        </div>
+      </div>
+      <div class="tc fi d2">
+        <div class="stars">★★★★★</div>
+        <p class="tq">"The API is exceptional. We built a complete custom provisioning workflow in 2 days. What used to take our telecom team a week now happens automatically in seconds."</p>
+        <div class="ta">
+          <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&dpr=1" alt="Priya Sharma" class="tav pi lo" loading="lazy">
+          <div><div class="tname">Priya Sharma</div><div class="trole">Lead Engineer, TechBase Ltd.</div></div>
+        </div>
+      </div>
+      <div class="tc fi d4">
+        <div class="stars">★★★★★</div>
+        <p class="tq">"Nexli's failover is invisible. Our contact center has never experienced a dropped call due to carrier issues since we switched. The redundancy architecture is genuinely world-class."</p>
+        <div class="ta">
+          <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&dpr=1" alt="Carlos Reyes" class="tav pi lo" loading="lazy">
+          <div><div class="tname">Carlos Reyes</div><div class="trole">IT Director, ClearCall BPO</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-s" style="background-image:url('https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w">
+    <div class="fi">
+      <h2>Start Your <span class="gt">SIP Trunking</span> Journey Today</h2>
+      <p>Get your first trunk live in minutes. No contracts, no setup fees, no minimum commitment.</p>
+      <button class="btn bp btn-lg" onclick="openModal()">Get SIP Trunking Free →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="foot">
+  <div class="foot-main">
+    <div class="w">
+      <div class="foot-g">
+        <div>
+          <a href="index.html" class="flogo">Nex<span>li</span></a>
+          <p class="fdesc">Enterprise-grade VoIP and SIP trunking solutions for businesses worldwide. Connect smarter. Scale faster.</p>
+          <div class="fsoc">
+            <a href="#" class="fsc">𝕏</a><a href="#" class="fsc">in</a>
+            <a href="#" class="fsc">f</a><a href="#" class="fsc">▶</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="fch">Products</h4>
+          <ul class="fll">
+            <li><a href="sip-trunking.html">SIP Trunking</a></li>
+            <li><a href="did-numbers.html">DID Numbers</a></li>
+            <li><a href="#">Cloud PBX</a></li>
+            <li><a href="#">SMS Gateway</a></li>
+            <li><a href="#">Video Conferencing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="fch">Company</h4>
+          <ul class="fll">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="fch">Support</h4>
+          <ul class="fll">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Status Page</a></li>
+            <li><a href="#">Network Map</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="f-form">
+        <h3>Send Us a Message</h3>
+        <form onsubmit="submitFooter(event)">
+          <div class="ffg">
+            <div class="fg"><label>Name</label><input type="text" placeholder="John Smith" required></div>
+            <div class="fg"><label>Email</label><input type="email" placeholder="john@company.com" required></div>
+            <div class="fg fw"><label>Message</label><textarea placeholder="How can we help?" required></textarea></div>
+          </div>
+          <div class="f-suc" id="f-suc">✓ Message received! We'll respond within 24 hours.</div>
+          <button type="submit" class="btn bp" style="margin-top:14px">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="w">
+    <div class="foot-bot">
+      <p>© 2025 Nexli Technologies Inc. All rights reserved.</p>
+      <div class="fbl">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ MODAL ══ -->
+<div class="ov" id="ov">
+  <div class="md">
+    <button class="md-x" onclick="closeModal()">✕</button>
+    <div id="mf">
+      <h2 id="md-title">Get SIP Trunking</h2>
+      <p class="md-sub" id="md-sub">Set up your first SIP trunk in minutes. No contracts, no setup fees.</p>
+      <form onsubmit="submitModal(event)">
+        <div class="mfg"><label>Full Name</label><input type="text" id="md-name" placeholder="John Smith" required></div>
+        <div class="mfg"><label>Work Email</label><input type="email" placeholder="john@company.com" required></div>
+        <div class="mfg" id="comp-wrap"><label>Company</label><input type="text" placeholder="Acme Corp"></div>
+        <div class="mfg" id="plan-wrap" style="display:none"><label>Selected Plan</label><input type="text" id="md-plan" readonly style="opacity:.65;cursor:not-allowed"></div>
+        <button type="submit" class="btn bp btn-lg">Get Started Free →</button>
+      </form>
+    </div>
+    <div class="md-ok" id="md-ok">
+      <div class="md-ok-ico">🎉</div>
+      <h3>You're In!</h3>
+      <p>Check your email for the confirmation link and next steps to get started.</p>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

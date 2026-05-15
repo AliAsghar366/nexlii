@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Pricing — Simple & Transparent VoIP Plans | Nexli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="nav" id="nav">
+  <div class="w">
+    <a href="index.html" class="nav-logo">Nex<span>li</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sip-trunking.html">SIP Trunking</a></li>
+      <li><a href="did-numbers.html">DID Numbers</a></li>
+      <li><a href="pricing.html" class="on">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <div class="nav-btns">
+      <button class="btn bo" onclick="openModal()">Login</button>
+      <button class="btn bp" onclick="openModal()">Get Started</button>
+    </div>
+    <div class="ham" id="ham"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mob" id="mob">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sip-trunking.html">SIP Trunking</a></li>
+      <li><a href="did-numbers.html">DID Numbers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <div class="mob-btns">
+      <button class="btn bo" onclick="openModal()">Login</button>
+      <button class="btn bp" onclick="openModal()">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero short" style="background-image:url('https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w hero-in">
+    <div class="hc">
+      <div class="htag">Simple Pricing</div>
+      <h1>Transparent Plans for<br><span class="gt">Every Business Size</span></h1>
+      <p class="hero-p">No hidden fees. No long-term contracts. Scale up or down at any time. Start free today — upgrade when you're ready.</p>
+      <div class="htrust">
+        <span class="ht"><span class="htck">✓</span>14-day free trial</span>
+        <span class="ht"><span class="htck">✓</span>No credit card needed</span>
+        <span class="ht"><span class="htck">✓</span>Cancel anytime</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING CARDS ══ -->
+<section class="s" style="background:var(--light)">
+  <div class="w">
+    <div class="prg">
+      <!-- Starter -->
+      <div class="prc fi">
+        <div class="pname">Starter</div>
+        <div class="pprice"><span class="amt">$19</span><span class="per">/month</span></div>
+        <div class="pdesc">Perfect for small businesses and startups exploring VoIP for the first time.</div>
+        <ul class="pfl">
+          <li>5 SIP Channels</li>
+          <li>2 DID Numbers Included</li>
+          <li>1,000 Minutes / month</li>
+          <li>Basic Analytics Dashboard</li>
+          <li>Email &amp; Chat Support</li>
+          <li>Standard HD Voice (G.711)</li>
+          <li>Portal &amp; API Access</li>
+        </ul>
+        <button class="btn bod" onclick="openModal('Get Starter Plan','Start with Starter at $19/month. No credit card required.','Starter — $19/mo')">Get Starter →</button>
+      </div>
+
+      <!-- Business (featured) -->
+      <div class="prc hot fi d2">
+        <div class="hbadge">Most Popular</div>
+        <div class="pname">Business</div>
+        <div class="pprice"><span class="amt gt">$79</span><span class="per">/month</span></div>
+        <div class="pdesc">The complete solution for growing teams that need reliability, scale, and premium support.</div>
+        <ul class="pfl">
+          <li>25 SIP Channels</li>
+          <li>10 DID Numbers Included</li>
+          <li>10,000 Minutes / month</li>
+          <li>Advanced Analytics &amp; CDR Export</li>
+          <li>Priority 24/7 Phone &amp; Chat Support</li>
+          <li>HD Voice + Video Calling</li>
+          <li>Automatic Failover &amp; Redundancy</li>
+          <li>Full REST API Access</li>
+          <li>Call Recording (50 hrs storage)</li>
+          <li>SMS-capable Numbers</li>
+        </ul>
+        <button class="btn bp" onclick="openModal('Get Business Plan','Start with Business at $79/month. Most popular plan.','Business — $79/mo')">Get Business →</button>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="prc fi d4">
+        <div class="pname">Enterprise</div>
+        <div class="pprice"><span class="amt">Custom</span></div>
+        <div class="pdesc">Tailored for large organizations with custom requirements, dedicated infrastructure, and SLAs.</div>
+        <ul class="pfl">
+          <li>Unlimited SIP Channels</li>
+          <li>Custom DID Number Portfolio</li>
+          <li>Unlimited Minutes</li>
+          <li>Custom Reporting &amp; BI Integration</li>
+          <li>Dedicated Account Manager</li>
+          <li>Custom SLA up to 99.999%</li>
+          <li>On-Premise Deployment Option</li>
+          <li>White-Label Available</li>
+          <li>Unlimited Call Recording</li>
+          <li>Custom Contract &amp; Billing</li>
+        </ul>
+        <button class="btn bod" onclick="openModal('Contact Our Sales Team','Tell us about your requirements and we will build a custom plan.','Enterprise — Custom')">Contact Sales →</button>
+      </div>
+    </div>
+
+    <!-- Pay-as-you-go note -->
+    <div style="text-align:center;margin-top:40px;padding:24px;background:#fff;border-radius:16px;border:1px solid rgba(0,87,255,.08)">
+      <p style="color:var(--dark);font-size:15px;margin:0">
+        <strong>Need pay-as-you-go?</strong> All plans include PAYG calling rates from $0.006/min for US calls. DID numbers available as add-ons from $1/month.
+        <a href="#" style="color:var(--blue);font-weight:600;text-decoration:none"> View full rate card →</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMPARISON TABLE ══ -->
+<section class="s" style="background:#fff">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">Full Comparison</span>
+      <h2>Compare All <span class="gt">Plan Features</span></h2>
+      <p>Every feature, side by side. No surprises, no small print.</p>
+    </div>
+    <div style="overflow-x:auto">
+    <table class="ctbl">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Starter — $19/mo</th>
+          <th>Business — $79/mo</th>
+          <th>Enterprise — Custom</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>SIP Channels</strong></td><td>5</td><td>25</td><td>Unlimited</td></tr>
+        <tr><td><strong>Included DID Numbers</strong></td><td>2</td><td>10</td><td>Custom</td></tr>
+        <tr><td><strong>Included Minutes</strong></td><td>1,000</td><td>10,000</td><td>Unlimited</td></tr>
+        <tr><td><strong>Additional Channels</strong></td><td>$2/channel/mo</td><td>$1.50/channel/mo</td><td>Custom rate</td></tr>
+        <tr><td><strong>Voice Quality</strong></td><td>HD (G.711)</td><td>HD + Wideband</td><td>Ultra HD</td></tr>
+        <tr><td><strong>Automatic Failover</strong></td><td><span class="xx">—</span></td><td><span class="ck">✓</span></td><td><span class="ck">✓</span></td></tr>
+        <tr><td><strong>Call Recording</strong></td><td><span class="xx">—</span></td><td>50 hrs</td><td>Unlimited</td></tr>
+        <tr><td><strong>Video Calling</strong></td><td><span class="xx">—</span></td><td><span class="ck">✓</span></td><td><span class="ck">✓</span></td></tr>
+        <tr><td><strong>SMS-Capable Numbers</strong></td><td><span class="xx">—</span></td><td><span class="ck">✓</span></td><td><span class="ck">✓</span></td></tr>
+        <tr><td><strong>Analytics</strong></td><td>Basic</td><td>Advanced + CDR Export</td><td>Custom + BI integration</td></tr>
+        <tr><td><strong>REST API Access</strong></td><td>Read-only</td><td>Full access</td><td>Full + Webhooks</td></tr>
+        <tr><td><strong>Uptime SLA</strong></td><td>99.9%</td><td>99.99%</td><td>Up to 99.999%</td></tr>
+        <tr><td><strong>Support</strong></td><td>Email &amp; Chat</td><td>24/7 Priority</td><td>Dedicated Manager</td></tr>
+        <tr><td><strong>On-Premise Option</strong></td><td><span class="xx">—</span></td><td><span class="xx">—</span></td><td><span class="ck">✓</span></td></tr>
+        <tr><td><strong>White-Label</strong></td><td><span class="xx">—</span></td><td><span class="xx">—</span></td><td><span class="ck">✓</span></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="s" style="background:var(--light)">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">FAQ</span>
+      <h2>Frequently Asked <span class="gt">Questions</span></h2>
+      <p>Everything you need to know about Nexli pricing and plans.</p>
+    </div>
+    <div class="faq-w">
+      <div class="fai">
+        <div class="faq">Is there a free trial? <span class="ico">+</span></div>
+        <div class="faa"><div class="faa-in">Yes! Every plan comes with a 14-day free trial — no credit card required. You'll get full access to all features in the plan you choose so you can test everything before committing.</div></div>
+      </div>
+      <div class="fai">
+        <div class="faq">Can I change my plan at any time? <span class="ico">+</span></div>
+        <div class="faa"><div class="faa-in">Absolutely. Upgrade or downgrade your plan at any time from your dashboard. Upgrades take effect immediately. Downgrades take effect at the start of your next billing cycle. There are no penalties or fees for changing plans.</div></div>
+      </div>
+      <div class="fai">
+        <div class="faq">What happens if I exceed my included minutes? <span class="ico">+</span></div>
+        <div class="faa"><div class="faa-in">If you use more minutes than your plan includes, additional minutes are billed at our standard PAYG rates — as low as $0.006/min for US calls. You'll receive an alert at 80% and 100% of your included minutes each month. You can also set hard caps to prevent overage if preferred.</div></div>
+      </div>
+      <div class="fai">
+        <div class="faq">Does Nexli work with my existing PBX? <span class="ico">+</span></div>
+        <div class="faa"><div class="faa-in">Yes. Nexli SIP trunking is compatible with all major SIP-based PBX systems including 3CX, FreePBX, Asterisk, Cisco CUCM, Avaya, Microsoft Teams Direct Routing, and many more. Our team provides step-by-step configuration guides for every major platform.</div></div>
+      </div>
+      <div class="fai">
+        <div class="faq">How quickly can I get set up? <span class="ico">+</span></div>
+        <div class="faa"><div class="faa-in">Most customers are live within 5 minutes. Sign up, add your SIP credentials to your PBX, and make your first call. DID numbers activate instantly. If you need SIP trunk configuration assistance, our support team is available 24/7.</div></div>
+      </div>
+      <div class="fai">
+        <div class="faq">What payment methods do you accept? <span class="ico">+</span></div>
+        <div class="faa"><div class="faa-in">We accept all major credit and debit cards (Visa, Mastercard, Amex), PayPal, ACH bank transfers, and wire transfer for Enterprise plans. All payments are processed securely via Stripe. Monthly and annual billing options are available.</div></div>
+      </div>
+      <div class="fai">
+        <div class="faq">Do you offer volume discounts? <span class="ico">+</span></div>
+        <div class="faa"><div class="faa-in">Yes. Significant volume discounts are available for high-usage customers and resellers. Contact our sales team to discuss custom pricing based on your monthly call volume, channel count, and DID number requirements.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIAL STRIP ══ -->
+<section class="s" style="background:#fff">
+  <div class="w">
+    <div class="sh">
+      <span class="tag">What Customers Say</span>
+      <h2>Businesses That <span class="gt">Love Nexli</span></h2>
+    </div>
+    <div class="tg">
+      <div class="tc fi">
+        <div class="stars">★★★★★</div>
+        <p class="tq">"We moved to the Business plan 8 months ago and haven't looked back. The pricing is incredibly fair for what you get — especially the failover and analytics features."</p>
+        <div class="ta">
+          <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&dpr=1" alt="Tom Richards" class="tav pi lo" loading="lazy">
+          <div><div class="tname">Tom Richards</div><div class="trole">COO, Elevate Solutions</div></div>
+        </div>
+      </div>
+      <div class="tc fi d2">
+        <div class="stars">★★★★★</div>
+        <p class="tq">"The Starter plan is perfect for our small team. We get everything we need without paying for features we don't use. The upgrade path is seamless too."</p>
+        <div class="ta">
+          <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&dpr=1" alt="Lisa Park" class="tav pi lo" loading="lazy">
+          <div><div class="tname">Lisa Park</div><div class="trole">Founder, QuickServe Ltd.</div></div>
+        </div>
+      </div>
+      <div class="tc fi d4">
+        <div class="stars">★★★★★</div>
+        <p class="tq">"Our Enterprise contract gave us a custom SLA, dedicated support, and pricing that beat every competitor we evaluated. The white-label option was a bonus we didn't even know we needed."</p>
+        <div class="ta">
+          <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&dpr=1" alt="David Kim" class="tav pi lo" loading="lazy">
+          <div><div class="tname">David Kim</div><div class="trole">CEO, Vantage Telecom</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-s" style="background-image:url('https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="w">
+    <div class="fi">
+      <h2>Start Your <span class="gt">Free 14-Day Trial</span></h2>
+      <p>No credit card required. Full access to all features. Cancel anytime. Set up in under 5 minutes.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <button class="btn bp btn-lg" onclick="openModal()">Start Free Trial →</button>
+        <button class="btn bo btn-lg" onclick="openModal('Talk to Sales','Our team will help you find the right plan for your business size and requirements.','Enterprise — Custom')">Talk to Sales</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="foot">
+  <div class="foot-main">
+    <div class="w">
+      <div class="foot-g">
+        <div>
+          <a href="index.html" class="flogo">Nex<span>li</span></a>
+          <p class="fdesc">Enterprise-grade VoIP and SIP trunking solutions for businesses worldwide. Connect smarter. Scale faster.</p>
+          <div class="fsoc">
+            <a href="#" class="fsc">𝕏</a><a href="#" class="fsc">in</a>
+            <a href="#" class="fsc">f</a><a href="#" class="fsc">▶</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="fch">Products</h4>
+          <ul class="fll">
+            <li><a href="sip-trunking.html">SIP Trunking</a></li>
+            <li><a href="did-numbers.html">DID Numbers</a></li>
+            <li><a href="#">Cloud PBX</a></li>
+            <li><a href="#">SMS Gateway</a></li>
+            <li><a href="#">Video Conferencing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="fch">Company</h4>
+          <ul class="fll">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="fch">Support</h4>
+          <ul class="fll">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Status Page</a></li>
+            <li><a href="#">Network Map</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="f-form">
+        <h3>Send Us a Message</h3>
+        <form onsubmit="submitFooter(event)">
+          <div class="ffg">
+            <div class="fg"><label>Name</label><input type="text" placeholder="John Smith" required></div>
+            <div class="fg"><label>Email</label><input type="email" placeholder="john@company.com" required></div>
+            <div class="fg fw"><label>Message</label><textarea placeholder="How can we help?" required></textarea></div>
+          </div>
+          <div class="f-suc" id="f-suc">✓ Message received! We'll respond within 24 hours.</div>
+          <button type="submit" class="btn bp" style="margin-top:14px">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="w">
+    <div class="foot-bot">
+      <p>© 2025 Nexli Technologies Inc. All rights reserved.</p>
+      <div class="fbl">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ MODAL ══ -->
+<div class="ov" id="ov">
+  <div class="md">
+    <button class="md-x" onclick="closeModal()">✕</button>
+    <div id="mf">
+      <h2 id="md-title">Start Your Free Trial</h2>
+      <p class="md-sub" id="md-sub">14 days free. No credit card required. Cancel anytime.</p>
+      <form onsubmit="submitModal(event)">
+        <div class="mfg"><label>Full Name</label><input type="text" id="md-name" placeholder="John Smith" required></div>
+        <div class="mfg"><label>Work Email</label><input type="email" placeholder="john@company.com" required></div>
+        <div class="mfg" id="comp-wrap"><label>Company</label><input type="text" placeholder="Acme Corp"></div>
+        <div class="mfg" id="plan-wrap" style="display:none"><label>Selected Plan</label><input type="text" id="md-plan" readonly style="opacity:.65;cursor:not-allowed"></div>
+        <button type="submit" class="btn bp btn-lg">Start Free Trial →</button>
+      </form>
+    </div>
+    <div class="md-ok" id="md-ok">
+      <div class="md-ok-ico">🎉</div>
+      <h3>You're In!</h3>
+      <p>Check your email for the confirmation link. Your 14-day trial starts now.</p>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
