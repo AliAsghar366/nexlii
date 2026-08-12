@@ -468,13 +468,39 @@ p{line-height:1.75;color:#6B7280}
 /* ══════════════════════════════════════════════════
    RESPONSIVE
 ══════════════════════════════════════════════════ */
-@media(max-width:1100px){
+
+/* Ultra-wide screens (1400px+) */
+@media(min-width:1400px){
+  .w{max-width:1320px;padding:0 32px}
+  .hero h1{font-size:62px}
+  .sh h2{font-size:42px}
+  .cta-s h2{font-size:48px}
+  .fsplit{gap:100px}
+  .foot-g{gap:64px}
+}
+
+/* Large desktops (1200-1399px) */
+@media(min-width:1200px) and (max-width:1399px){
+  .w{max-width:1140px;padding:0 28px}
+  .hero h1{font-size:52px}
+}
+
+/* Desktops (1024-1199px) */
+@media(min-width:1024px) and (max-width:1199px){
+  .w{max-width:980px;padding:0 24px}
+  .hero h1{font-size:46px}
+  .fsplit{gap:56px}
+  .foot-g{gap:40px}
   .tmg{grid-template-columns:repeat(2,1fr)}
   .cg4{grid-template-columns:repeat(2,1fr)}
 }
-@media(max-width:1024px){
+
+/* Tablets landscape (768-1023px) */
+@media(min-width:768px) and (max-width:1023px){
+  .w{padding:0 20px}
   .hero h1{font-size:40px}
-  .h2c{grid-template-columns:1fr}
+  .hero-p{font-size:17px;max-width:420px}
+  .h2c{grid-template-columns:1fr;gap:40px}
   .hv{display:none}
   .fsplit{grid-template-columns:1fr;gap:36px}
   .fsplit.rev{direction:ltr}
@@ -490,30 +516,173 @@ p{line-height:1.75;color:#6B7280}
   .pg::before{display:none}
   .val-g{grid-template-columns:1fr}
   .nt-g{grid-template-columns:1fr}
+  .tmg{grid-template-columns:repeat(2,1fr)}
+  .sbar{padding:44px 0}
+  .s{padding:72px 0}
+  .cta-s{padding:88px 0}
 }
-@media(max-width:768px){
+
+/* Tablets portrait (600-767px) */
+@media(min-width:600px) and (max-width:767px){
+  .w{padding:0 20px}
   .nav-links,.nav-btns{display:none}
   .ham{display:flex}
-  .hero h1{font-size:30px}
-  .hero-p{font-size:16px}
-  .sbg{grid-template-columns:repeat(2,1fr)}
+  .hero h1{font-size:34px}
+  .hero-p{font-size:16px;max-width:100%}
+  .hero{padding-top:80px}
+  .sbg{grid-template-columns:repeat(2,1fr);gap:24px}
   .cg,.cg2{grid-template-columns:1fr}
-  .sh h2{font-size:26px}
-  .cta-s h2{font-size:26px}
+  .sh h2{font-size:28px}
+  .sh p{font-size:15px}
+  .cta-s h2{font-size:28px}
+  .cta-s p{font-size:15px}
   .blg{grid-template-columns:1fr}
-  .foot-g{grid-template-columns:1fr}
+  .foot-g{grid-template-columns:1fr;gap:28px}
   .ffg{grid-template-columns:1fr}
-  .foot-bot{flex-direction:column;gap:10px;text-align:center}
+  .foot-bot{flex-direction:column;gap:12px;text-align:center}
   .nl-f{flex-direction:column}
-  .tmg{grid-template-columns:repeat(2,1fr)}
   .hbtns{flex-direction:column;align-items:flex-start}
   .hc .hbtns{align-items:center}
   .nt-g{grid-template-columns:1fr}
+  .s{padding:64px 0}
+  .s-sm{padding:48px 0}
+  .cta-s{padding:72px 0}
+  .nav{padding:12px 0}
+  .md{padding:32px;margin:16px}
+  .btn{padding:12px 24px;font-size:14px}
+  .btn-lg{padding:14px 28px;font-size:15px}
 }
-@media(max-width:480px){
-  .hero h1{font-size:24px}
-  .w{padding:0 16px}
-  .s{padding:60px 0}
+
+/* Large phones (480-599px) */
+@media(min-width:480px) and (max-width:599px){
+  .w{padding:0 18px}
+  .nav-links,.nav-btns{display:none}
+  .ham{display:flex}
+  .hero h1{font-size:30px}
+  .hero-p{font-size:15px;max-width:100%}
+  .hero{padding-top:76px}
+  .sbg{grid-template-columns:1fr;gap:20px}
+  .cg,.cg2{grid-template-columns:1fr}
+  .sh h2{font-size:24px}
+  .sh p{font-size:14px}
+  .cta-s h2{font-size:24px}
+  .cta-s p{font-size:14px}
+  .blg{grid-template-columns:1fr}
+  .foot-g{grid-template-columns:1fr;gap:24px}
+  .ffg{grid-template-columns:1fr}
+  .foot-bot{flex-direction:column;gap:12px;text-align:center}
+  .nl-f{flex-direction:column}
+  .hbtns{flex-direction:column;align-items:stretch}
+  .hc .hbtns{align-items:center}
+  .nt-g{grid-template-columns:1fr}
   .tmg{grid-template-columns:1fr}
   .tg{grid-template-columns:1fr}
+  .s{padding:56px 0}
+  .s-sm{padding:40px 0}
+  .cta-s{padding:64px 0}
+  .nav{padding:10px 0}
+  .md{padding:28px;margin:12px}
+  .btn{padding:11px 20px;font-size:13px}
+  .btn-lg{padding:13px 24px;font-size:14px}
+  .htrust{gap:16px}
+  .ht{font-size:12px}
+  .nav-logo{font-size:18px}
+}
+
+/* Small phones (320-479px) */
+@media(max-width:479px){
+  .w{padding:0 16px}
+  .nav-links,.nav-btns{display:none}
+  .ham{display:flex}
+  .hero h1{font-size:24px;line-height:1.15}
+  .hero-p{font-size:14px;max-width:100%;line-height:1.65}
+  .hero{padding-top:72px;min-height:auto;padding-bottom:60px}
+  .sbg{grid-template-columns:1fr;gap:16px}
+  .cg,.cg2{grid-template-columns:1fr}
+  .sh h2{font-size:22px}
+  .sh p{font-size:13px}
+  .cta-s h2{font-size:22px}
+  .cta-s p{font-size:13px}
+  .blg{grid-template-columns:1fr}
+  .foot-g{grid-template-columns:1fr;gap:20px}
+  .ffg{grid-template-columns:1fr}
+  .foot-bot{flex-direction:column;gap:10px;text-align:center}
+  .nl-f{flex-direction:column}
+  .hbtns{flex-direction:column;align-items:stretch}
+  .hc .hbtns{align-items:center}
+  .nt-g{grid-template-columns:1fr}
+  .tmg{grid-template-columns:1fr}
+  .tg{grid-template-columns:1fr}
+  .s{padding:48px 0}
+  .s-sm{padding:36px 0}
+  .cta-s{padding:56px 0}
+  .nav{padding:8px 0}
+  .md{padding:24px;margin:10px}
+  .btn{padding:10px 18px;font-size:12px}
+  .btn-lg{padding:12px 20px;font-size:13px}
+  .htrust{gap:12px;flex-direction:column}
+  .ht{font-size:11px}
+  .nav-logo{font-size:16px}
+  .ham span{width:20px;height:2px}
+  .tag{font-size:10px;padding:4px 12px}
+  .sh{margin-bottom:40px}
+  .sbar{padding:40px 0}
+  .sn{font-size:32px}
+  .foot-main{padding:56px 0 28px}
+  .f-form{padding-top:32px}
+  .f-form h3{font-size:16px}
+  .mob ul{padding:6px 16px}
+  .mob-btns{padding:12px 16px}
+  .hcard img{height:200px}
+  .gc-img{height:140px}
+  .bc img{height:160px}
+  .bc.lg img{height:200px}
+  .tm img{height:180px}
+  .val img{height:120px}
+  .nt img{height:140px}
+}
+
+/* Ultra-small screens (<320px) */
+@media(max-width:319px){
+  .w{padding:0 12px}
+  .hero h1{font-size:20px}
+  .hero-p{font-size:13px}
+  .btn{padding:8px 14px;font-size:11px}
+  .nav-logo{font-size:14px}
+  .s{padding:40px 0}
+  .cta-s{padding:48px 0}
+}
+
+/* Landscape orientation adjustments */
+@media(max-height:500px) and (orientation:landscape){
+  .hero{min-height:auto;padding:60px 0}
+  .hero h1{font-size:28px}
+  .hero-p{font-size:14px;margin-bottom:20px}
+  .hbtns{margin-bottom:20px}
+  .s{padding:48px 0}
+  .cta-s{padding:56px 0}
+  .nav{padding:8px 0}
+}
+
+/* High DPI displays */
+@media(-webkit-min-device-pixel-ratio:2),(min-resolution:192dpi){
+  .nav-logo{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  h1,h2,h3{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+}
+
+/* Touch devices - larger touch targets */
+@media(hover:none) and (pointer:coarse){
+  .btn{padding:14px 28px;min-height:44px}
+  .nav-links a{padding:10px 14px;min-height:40px}
+  .ham{padding:10px}
+  .faq{padding:16px 20px}
+  .md-x{width:36px;height:36px}
+}
+
+/* Print styles */
+@media print{
+  .nav,.ham,.mob,.cta-s,.foot-bot,.btn{display:none}
+  .hero{min-height:auto;padding:40px 0}
+  .s{padding:30px 0}
+  body{background:#fff;color:#000}
 }
